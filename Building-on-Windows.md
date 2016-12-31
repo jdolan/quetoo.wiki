@@ -34,7 +34,7 @@ Now, we need to set up the data files for Quetoo. Download the latest MSVC build
 
 Once this is done, run the "quetoo-update.exe" executable in the bin folder to download all of the required files. You should run this periodically to download any new data files that might have been pushed. Keep in mind that updating will wipe all executables and replace them with ones from the latest master build.
 
-##Connect with Git
+##Connect Share With Git
 If you intend on doing development on the renderer side of things or wish to contribute maps, etc, you'll definitely want to clone the [Quetoo-Data](https://github.com/jdolan/quetoo-data) repository. Place it alongside the other three source directories mentioned above, so that your directory layout is as follows:
 
     \- Quetoo_Src
