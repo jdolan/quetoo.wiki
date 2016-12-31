@@ -22,7 +22,11 @@ Inside this folder, we must now checkout three repositories: [Objectively](https
 Quetoo and MVC expect this structure, so please don't stray from it. It keeps things simple! All directory/file listings from here-on will be relative to the hypothetical Quetoo_Src directory (such as .\quetoo\src\).
 
 #Prep
-Before opening Visual Studio, run .\quetoo\Quetoo.vs15\SET_ENV.ps1 - you shouldn't have to run this as an administrator since it only modifies the User environment. Here, you're going to enter the path to where Quetoo is/will be stored - for example, C:\Quetoo. The build tools and debugger will use this to figure out where to store built files and how to run the debugger.
+Before opening Visual Studio, we have to setup dependencies and set environment variables.
+
+First, the dependencies. In all three folders that were created above, go into the .\<project>\<project>.vs15\ folders and run the PREPARE_ALL.ps1 script. This will automatically download and initialize dependencies required by the third party libraries. These will only download them once and keep these versions stored locally. Note that because some of the third party libraries are not handled by Quetoo or stored in our repos, it may be possible that some of the links will decay or be unavailable in the future. If that's the case, let us know so we can fix the dependency.
+
+Now, run .\quetoo\Quetoo.vs15\SET_ENV.ps1 - you shouldn't have to run this as an administrator since it only modifies the User environment. Here, you're going to enter the path to where Quetoo is/will be stored - for example, C:\Quetoo. The build tools and debugger will use this to figure out where to store built files and how to run the debugger.
 
 Now, we need to set up the data files for Quetoo. Download the latest MSVC build from [the downloads page](http://quetoo.org/pages/downloads) and extract it to the QUETOO_HOME directory that you decided on earlier. This will create the structure as follows:
 
