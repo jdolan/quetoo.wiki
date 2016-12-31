@@ -11,13 +11,13 @@ First, we need a clean folder to work with. Make an empty folder - the name is u
 
 Inside this folder, we must now checkout three repositories: [Objectively](https://github.com/jdolan/objectively), [ObjectivelyMVC](https://github.com/jdolan/objectivelymvc), and [Quetoo](https://github.com/jdolan/quetoo). Place them in their respective folders, named the same as the repository (this is super important!). Your directory structure will look like this:
 
-    \- Quetoo_Src
-      \- objectively
-        \- src, etc
-      \- objectivelymvc
-        \- src, etc
-      \- quetoo
-        \- src, etc
+    - Quetoo_Src
+      - objectively
+        - src, etc
+      - objectivelymvc
+        - src, etc
+      - quetoo
+        - src, etc
 
 Quetoo and MVC expect this structure, so please don't stray from it. It keeps things simple! All directory/file listings from here-on will be relative to the hypothetical Quetoo_Src directory (such as .\quetoo\src\).
 
@@ -26,22 +26,22 @@ Before opening Visual Studio, run .\quetoo\Quetoo.vs15\SET_ENV.ps1 - you shouldn
 
 Now, we need to set up the data files for Quetoo. Download the latest MSVC build from [the downloads page](http://quetoo.org/pages/downloads) and extract it to the QUETOO_HOME directory that you decided on earlier. This will create the structure as follows:
 
-    \- Quetoo
-      \- bin
-      \- share
-      \- lib
-      \- etc
+    - Quetoo
+      - bin
+      - share
+      - lib
+      - etc
 
 Once this is done, run the "quetoo-update.exe" executable in the bin folder to download all of the required files. You should run this periodically to download any new data files that might have been pushed. Keep in mind that updating will wipe all executables and replace them with ones from the latest master build.
 
 ##Connect Share With Git
 If you intend on doing development on the renderer side of things or wish to contribute maps, etc, you'll definitely want to clone the [Quetoo-Data](https://github.com/jdolan/quetoo-data) repository. Place it alongside the other three source directories mentioned above, so that your directory layout is as follows:
 
-    \- Quetoo_Src
-      \- quetoo, objectively, objectivelymvc
-      \- quetoo-data
-        \- src
-        \- target
+    - Quetoo_Src
+      - quetoo, objectively, objectivelymvc
+      - quetoo-data
+        - src
+        - target
 
 Once your layout matches that, you can now run .\quetoo\Quetoo.vs15\MAKE_DATA_JUNCTION.ps1 - this will create a directory junction for you in your QUETOO_HOME\share directory to the target directory. Now, you can just do a "git pull" in the quetoo-data directory if you want to check for updates to the data. If you've done this, however, *don't run quetoo-update* as it may destroy files inside target and mess up with the git syncing.
 
