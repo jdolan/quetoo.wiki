@@ -1,7 +1,7 @@
 Building Quetoo on Windows requires a little effort, but should be fairly straightforward for anybody used to development with Visual Studio.
 
 #Prerequisites
-* Microsoft Visual Studio 2015 (Community Edition works fine) or greater. Builds have been tested on VS2015 and VS2017 RC. Basically, you need any VS with support for the Clang framework.
+* Microsoft Visual Studio 2015 (Community Edition works fine) or greater. Builds have been tested on VS2015 and VS2017. Basically, you need any VS with support for the Clang framework.
 * Environment capable of running PowerShell scripts (you could do these by hand but I wouldn't recommend it)
 * Windows 7 SP1 or greater is required to build & run, since the framework only works on those versions of Windows.
 * Spare time
