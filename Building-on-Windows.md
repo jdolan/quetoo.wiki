@@ -28,7 +28,7 @@ First, the dependencies. In all three folders that were created above, go into t
 
 Now, run .\quetoo\Quetoo.vs15\SET_ENV.ps1 - you shouldn't have to run this as an administrator since it only modifies the User environment. Here, you're going to enter the path to where Quetoo is/will be stored - for example, C:\Quetoo. The build tools and debugger will use this to figure out where to store built files and how to run the debugger.
 
-Now, we need to set up the data files for Quetoo. Download the latest MSVC build from [the downloads page](http://quetoo.org/pages/downloads) and extract it to the QUETOO_HOME directory that you decided on earlier. This will create the structure as follows:
+Now, we need to set up the data files for Quetoo. Download the latest MSVC build/installer from [the downloads page](http://quetoo.org/pages/downloads) and extract it to the QUETOO_HOME directory that you decided on earlier. This will create the structure as follows:
 
     - Quetoo
       - bin
