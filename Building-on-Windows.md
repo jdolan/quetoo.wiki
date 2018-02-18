@@ -42,7 +42,9 @@ Once this is done, run the "quetoo-update.exe" executable in the bin folder to d
 If you intend on doing development on the renderer side of things or wish to contribute maps, etc, you'll definitely want to clone the [Quetoo-Data](https://github.com/jdolan/quetoo-data) repository. Place it alongside the other three source directories mentioned above, so that your directory layout is as follows:
 
     - Quetoo_Src
-      - quetoo, objectively, objectivelymvc
+      - quetoo
+      - objectively
+      - objectivelymvc
       - quetoo-data
         - src
         - target
